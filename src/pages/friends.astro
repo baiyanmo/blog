@@ -40,7 +40,7 @@ const items: FriendItem[] = [
 		<div class='card-base z-10 px-9 py-6 relative w-full'>
 			<div class='grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8 my-4' id='friends-list'>
 				{items.map((item) => (
-					<div class='friend-card flex flex-nowrap items-stretch h-28 gap-4 rounded-[var(--radius-large)]'>
+					<div class='friend-card interactive-card flex flex-nowrap items-stretch h-28 gap-4 rounded-[var(--radius-large)]'>
 						<div class='w-28 h-28 flex-shrink-0 rounded-lg overflow-hidden bg-zinc-200 dark:bg-zinc-900'>
 							<img
 								src={item.imgurl}
@@ -65,7 +65,7 @@ const items: FriendItem[] = [
 								xmlns:xlink='http://www.w3.org/1999/xlink'
 								aria-hidden='true'
 								role='img'
-								class='transition text-[var(--primary)] text-4xl mx-auto iconify iconify--material-symbols'
+								class='transition text-[var(--primary)] text-4xl mx-auto iconify iconify--material-symbols enter-chevron'
 								width='1em'
 								height='1em'
 								viewBox='0 0 24 24'
