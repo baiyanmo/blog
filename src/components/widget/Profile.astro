@@ -8,14 +8,14 @@ const config = profileConfig;
 
 // Map icon names to social network identifiers
 const getSocialType = (iconName: string) => {
-  if (iconName.includes('github')) return 'github';
-  if (iconName.includes('twitter')) return 'twitter';
-  if (iconName.includes('steam')) return 'steam';
-  if (iconName.includes('spotify')) return 'spotify';
-  if (iconName.includes('pinterest')) return 'pinterest';
-  if (iconName.includes('dribbble')) return 'dribbble';
-  if (iconName.includes('telegram')) return 'telegram';
-  return 'default';
+	if (iconName.includes("github")) return "github";
+	if (iconName.includes("twitter")) return "twitter";
+	if (iconName.includes("steam")) return "steam";
+	if (iconName.includes("spotify")) return "spotify";
+	if (iconName.includes("pinterest")) return "pinterest";
+	if (iconName.includes("dribbble")) return "dribbble";
+	if (iconName.includes("telegram")) return "telegram";
+	return "default";
 };
 ---
 <div class="card-base p-3">
