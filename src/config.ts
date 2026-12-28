@@ -59,6 +59,11 @@ export const navBarConfig: NavBarConfig = {
 			url: "https://github.com/baiyanmo", // Internal links should not include the base path, as it is automatically added
 			external: true, // Show an external link icon and will open in a new tab
 		},
+		{
+			name: "🐟 大肥鱼控制",
+			url: "http://47.238.126.26:8001/web/",
+			external: true,
+		},
 	],
 };
 
